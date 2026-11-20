@@ -18,11 +18,11 @@ let package = Package(
     dependencies: [],
     targets: [
         .binaryTarget(name: "PAGAdSDK",
-                      url: "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/8.4.0.8/PAGAdSDK.xcframework.zip",
-                      checksum: "93ad3e416fe84fb92fe8a6940c3d302b6679bd9fc509ce374b09a9babb5665f8"),
+                      url: "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/8.4.0.9/PAGAdSDK.xcframework.zip",
+                      checksum: "ae4502d882756fa00fb044af89ceb1bea633fcefeecc278cf1fb73a29c14d7a3"),
         .binaryTarget(name: "TikTokBusinessSDK",
-                      url: "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/8.4.0.8/TikTokBusinessSDK.xcframework.zip",
-                      checksum: "57bf1e6419621c2d1377b82bcc3482ce8fe14900690d98647d4edde021c74da4"),
+                      url: "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/8.4.0.9/TikTokBusinessSDK.xcframework.zip",
+                      checksum: "6ed8af69350c85fd949ba9a8c1756beaaa2877eb74abe1c137a51b2d5f2e7ad8"),
         .target(
             name: "AdsGlobalPackage",
             dependencies: [
