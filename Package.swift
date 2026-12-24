@@ -19,11 +19,11 @@ let package = Package(
     dependencies: [],
     targets: [
         .binaryTarget(name: "PAGAdSDK",
-                      url: "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/8.5.0.6/revisions/bcb7bc7acc5399c7d804561ec2a02df4f9fd0c6dff795b770491bbbc3a6bb1f2/PAGAdSDK.xcframework.zip",
-                      checksum: "bcb7bc7acc5399c7d804561ec2a02df4f9fd0c6dff795b770491bbbc3a6bb1f2"),
+                      url: "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/8.1.1.4/revisions/cbe0cf62f81e7ee7ec124b789ca2530621bded95f3244c09b6c622808eaf26e3/PAGAdSDK.xcframework.zip",
+                      checksum: "cbe0cf62f81e7ee7ec124b789ca2530621bded95f3244c09b6c622808eaf26e3"),
         .binaryTarget(name: "TikTokBusinessSDK",
-                      url: "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/8.5.0.6/revisions/2ac30d917d990db210e6d3d4d0039ce2d322f207ac5c215ed457ece8e856683f/TikTokBusinessSDK.xcframework.zip",
-                      checksum: "2ac30d917d990db210e6d3d4d0039ce2d322f207ac5c215ed457ece8e856683f"),
+                      url: "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/8.1.1.4/revisions/7275261e0c47b93dc1f5d77f3bf03d3c44c839e33f586b36806f4f2bf0506d0a/TikTokBusinessSDK.xcframework.zip",
+                      checksum: "7275261e0c47b93dc1f5d77f3bf03d3c44c839e33f586b36806f4f2bf0506d0a"),
         .target(
             name: "TikTokBusinessSDKSupport",
             dependencies: [.target(name: "TikTokBusinessSDK")],
